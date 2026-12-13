@@ -201,10 +201,10 @@ function finish(){
  $("progress").style.width="100%";
  $("progressCount").textContent=`${qs.length} / ${qs.length} answered`;
  $("score").textContent=score+"/"+qs.length;
- $("resultTitle").textContent=score===qs.length?"Excellent!":score>=7?"Well done!":"Quiz completed!";
+ $("resultTitle").textContent=score===qs.length?"Excellent!":score>=4?"Well done!":"Quiz completed!";
  $("message").textContent=score===qs.length
   ?"Perfect score. You applied the prompt engineering ideas accurately."
-  :score>=7
+  :score>=4
   ?"Good work. Review the explanations for any questions you missed."
   :"Good effort. Review the key ideas and try the quiz again.";
  $("review").innerHTML="<h3>Answer review</h3>";
